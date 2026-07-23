@@ -3,122 +3,141 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Watch Face Privacy Policy</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #0b0b0d;
-      --panel: #151518;
-      --text: #f1eee8;
-      --muted: #b9b2a7;
-      --accent: #d6a85b;
-      --line: #2c2a27;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: radial-gradient(circle at top right, #241c11, transparent 34rem), var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.65;
-    }
-
-    main {
-      width: min(920px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 64px 0;
-    }
-
-    header {
-      margin-bottom: 36px;
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: clamp(2rem, 6vw, 4.5rem);
-      line-height: 1;
-      letter-spacing: 0;
-    }
-
-    h2 {
-      margin: 34px 0 10px;
-      font-size: 1.2rem;
-      color: var(--accent);
-      letter-spacing: 0;
-    }
-
-    p,
-    li {
-      color: var(--muted);
-      font-size: 1rem;
-    }
-
-    a {
-      color: var(--accent);
-    }
-
-    .card {
-      background: color-mix(in srgb, var(--panel), transparent 4%);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 24px;
-    }
-
-    .updated {
-      color: var(--accent);
-      font-size: .95rem;
-      margin: 0;
-    }
-
-    ul {
-      padding-left: 1.3rem;
-    }
-  </style>
+  <meta name="description" content="Privacy Policy and Service Terms for FWF Live and BE Engineering watch faces.">
+  <title>FWF Live — Privacy &amp; Service Terms</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <header>
-      <p class="updated">Last updated: July 16, 2026</p>
-      <h1>Privacy Policy</h1>
-      <p>This policy applies to the Wear OS watch faces published by BE Engineering.</p>
-    </header>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="FWF Live legal information">
+      <img src="fwf-icon.png" width="52" height="52" alt="">
+      <span><strong>FWF Live</strong><small>BE Engineering</small></span>
+    </a>
+    <nav class="languages" aria-label="Language">
+      <a aria-current="page" href="./">EN</a>
+      <a href="tr/">TR</a>
+      <a href="pt-br/">PT-BR</a>
+    </nav>
+  </header>
 
-    <section class="card">
-      <h2>Covered Apps</h2>
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Legal information</p>
+      <h1>Privacy, explained.<br>Live service, defined.</h1>
+      <p class="lede">Plain-language information about what FWF Live processes, what stays on your devices, and how live football features are provided.</p>
+      <p class="updated">Effective and last updated: July 23, 2026</p>
+      <nav class="section-nav" aria-label="Page sections">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Service Terms</a>
+        <a href="#other-faces">Other Watch Faces</a>
+      </nav>
+    </section>
+
+    <article class="legal-card" id="privacy">
+      <p class="section-number">01</p>
+      <h2>Privacy Policy</h2>
+
+      <h3>Who we are and what this policy covers</h3>
+      <p>BE Engineering (“we”, “us”) provides FWF Live: Football Watch Faces, including its Android phone app, Wear OS app and watch faces, live football service, and related features. The FWF Live package name is <code>studio.vahap.azimuth01</code>. This policy also covers the local-only watch faces listed under <a href="#other-faces">Other Watch Faces</a>.</p>
+      <p>Privacy questions may be sent to <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>.</p>
+
+      <h3>Information kept on your phone and watch</h3>
       <ul>
-        <li>Aureon Chronograph 01, package name: studio.vahap.aureonchrono01</li>
-        <li>Celestine Reserve 01, package name: studio.vahap.celestinereserve01</li>
-        <li>Circadia Annual 01, package name: studio.vahap.circadiaannual01</li>
-        <li>Electric Stage 01, package name: studio.vahap.electricstage</li>
-        <li>Lumen Arc 01, package name: studio.vahap.lumenarc01</li>
-        <li>Noir Meridian 01, package name: studio.vahap.noirmeridian</li>
-        <li>Vinyl Pulse 01, package name: studio.vahap.vinylpulse</li>
-        <li>Backstage Console 01, package name: studio.vahap.backstageconsole</li>
+        <li>Your selected team, custom watch-face message, app language, and goal-celebration preference are stored locally.</li>
+        <li>Your custom message and preferences move between your paired phone and watch through Google Wear Data Layer. We do not receive them on our servers.</li>
+        <li>The watch keeps a rolling local diagnostic record of up to 80 match-state events. It may include a fixture identifier, event time, whether the screen was active or idle, notification-permission state, and whether a celebration opened. It contains no account, name, contact details, advertising identifier, or precise location. The paired phone can request this report from the watch for troubleshooting.</li>
+        <li>Steps, heart rate, battery, weather, alarm, and similar complication data are supplied by Wear OS providers and remain on the device. We do not send or store this information on our servers.</li>
       </ul>
 
-      <h2>Data Collection</h2>
-      <p>These watch faces do not collect, store, share, sell, or transmit personal data. They do not require account sign-in and do not use analytics, advertising SDKs, or tracking technologies.</p>
+      <h3>Information processed when live features are used</h3>
+      <p>Requests for fixtures, standings, match details, and live status reach our service on Cloudflare. The request identifies the requested team or competition and may include ordinary network and security metadata such as IP address, request time, route, response status, and technical client information. We do not create user accounts or build individual viewing profiles from these requests.</p>
+      <p>Technical Worker logs are used for security, reliability, and fault diagnosis and, where enabled, are retained for no more than seven days. Match, fixture, standing, and event records stored by our service describe football matches, not individual users.</p>
 
-      <h2>Device Permissions</h2>
-      <p>The watch faces are designed to run locally on Wear OS. They display time and watch-face visuals on the device. If a watch face displays optional information such as steps, date, or battery level, that information is provided by the operating system and remains on the device.</p>
+      <h3>Goal notifications</h3>
+      <p>FWF Live uses Firebase Cloud Messaging (FCM). Google may create an app-instance identifier and registration token and process the team topic selected by the watch to deliver messages. Our backend sends messages to public team topics and does not receive or store individual device registration tokens. Goal notifications and celebrations can be disabled at any time.</p>
 
-      <h2>Advertising</h2>
-      <p>These watch faces do not contain ads.</p>
+      <h3>Why we process information</h3>
+      <p>We process the limited information above to provide requested match features, deliver team notifications, secure and maintain the service, diagnose failures, and comply with legal obligations. Where applicable, these activities rely on performing the requested digital service, our legitimate interest in operating it securely, and your permission for optional notifications.</p>
 
-      <h2>Children's Privacy</h2>
-      <p>These watch faces are general-audience personalization products and do not knowingly collect information from children.</p>
+      <h3>Service providers</h3>
+      <ul>
+        <li><strong>Cloudflare</strong> hosts and protects the live-data service.</li>
+        <li><strong>Google Wear OS and Wear Data Layer</strong> connect the phone and watch and provide system complications.</li>
+        <li><strong>Google Firebase Cloud Messaging</strong> delivers team-topic notifications.</li>
+        <li><strong>SportMonks</strong> supplies football match data to our backend. It receives server-side data requests, not your custom message or local preferences.</li>
+        <li><strong>Google Play</strong> processes installation, licensing, purchases, and refunds under Google’s own terms and privacy policy.</li>
+      </ul>
+      <p>We do not sell personal data, show advertising, use advertising SDKs, or use third-party analytics in FWF Live.</p>
 
-      <h2>Changes</h2>
-      <p>If this policy changes, the updated version will be published on this page with a new update date.</p>
+      <h3>Retention and deletion</h3>
+      <p>Local preferences remain until they are replaced, app data is cleared, or the app is uninstalled. Diagnostic entries are automatically overwritten after 80 entries and are removed when watch-app data is cleared or the app is uninstalled. We do not maintain an FWF user account or a server-side profile requiring an account-deletion process.</p>
+      <p>Cloudflare technical logs, where enabled, are retained for up to seven days. Aggregated football data may be retained for service operation and historical match presentation because it is not linked to an individual user.</p>
 
-      <h2>Contact</h2>
-      <p>For privacy questions, contact <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>.</p>
-    </section>
+      <h3>Security and international processing</h3>
+      <p>We use encrypted HTTPS connections and limit processing to what is needed for the service. Our providers may process information in countries other than yours under their contractual and legal safeguards. No internet service can guarantee absolute security.</p>
+
+      <h3>Your choices and rights</h3>
+      <p>You may disable notifications, change teams, clear app data, or uninstall the apps. Depending on where you live, you may have rights to access, correct, delete, restrict, or object to personal-data processing and to complain to a data-protection authority. Because we do not operate accounts or server-side user profiles, we may not be able to connect ordinary technical logs to you without additional information.</p>
+
+      <h3>Children</h3>
+      <p>FWF Live is a general-audience football personalization product and is not directed to children below the minimum digital-consent age in their country. We do not knowingly collect personal information from children.</p>
+
+      <h3>Policy changes</h3>
+      <p>We will publish changes on this page and update the date above. Material changes affecting how personal information is processed will be communicated more prominently where reasonably possible.</p>
+    </article>
+
+    <article class="legal-card" id="terms">
+      <p class="section-number">02</p>
+      <h2>Service Terms</h2>
+
+      <h3>The service</h3>
+      <p>FWF Live combines locally installed football watch faces with online fixtures, standings, match events, live scores, match-day status, and optional goal notifications. Some features require a compatible phone, Wear OS watch, Google services, internet connection, supported competition, and current app version.</p>
+
+      <aside class="notice">
+        <strong>Live-service availability and maintenance</strong>
+        <p>We may temporarily limit, pause, or suspend live-data features for planned or emergency maintenance, security work, legal compliance, data-integrity checks, provider or network outages, capacity protection, or technical repair. A suspension may continue for as long as reasonably necessary to complete the work or resolve its cause. We will use reasonable efforts to minimize disruption and, where practical, give notice of planned maintenance. During a pause, installed watch faces and local functions may continue, while scores, fixtures, standings, events, and notifications may be unavailable, delayed, or stale.</p>
+        <p>This clause does not permit arbitrary withdrawal of paid core functionality and does not exclude remedies or other mandatory consumer rights under applicable law.</p>
+      </aside>
+
+      <h3>Live-data timing and accuracy</h3>
+      <p>Football data comes from third-party providers and can be delayed, incomplete, corrected, abandoned, or unavailable. A score or event may change after it first appears, including after VAR or official review. FWF Live is a fan-information and personalization product; it is not an official match record and must not be relied on for betting, financial decisions, emergency use, or any purpose requiring guaranteed real-time accuracy. Check an official competition or club source when accuracy is critical.</p>
+
+      <h3>Supported teams, competitions, and features</h3>
+      <p>Coverage depends on data-provider access, technical compatibility, rights, scheduling, and service capacity. We may add, remove, or change teams, competitions, presentation, or supporting features for a valid technical, legal, security, provider, or operational reason. We will not materially reduce paid functionality without considering applicable consumer rights and, where reasonably possible, providing notice.</p>
+
+      <h3>Purchases and refunds</h3>
+      <p>Purchases are processed by Google Play and are subject to its payment and refund processes. A purchase grants a personal, revocable, non-exclusive, non-transferable license to use the app on compatible devices associated with your account. It does not transfer ownership of the software, football data, club marks, or other intellectual property. Nothing in these terms limits refund, repair, price-reduction, termination, guarantee, or conformity rights that cannot lawfully be excluded.</p>
+
+      <h3>Updates and compatibility</h3>
+      <p>Android, Wear OS, Google services, and device manufacturers may change their platforms. We may provide updates needed for security, compatibility, data integrity, or continued operation. Failure to install a notified necessary update may affect features for reasons outside our control. We do not guarantee support for every device, operating-system version, or third-party service indefinitely.</p>
+
+      <h3>Your use of FWF Live</h3>
+      <p>You are responsible for custom text placed on your own watch and must not use the service unlawfully, interfere with its operation, probe protected systems, automate abusive request volumes, bypass access controls, redistribute protected football data, or reverse engineer the app except where applicable law expressly allows it.</p>
+
+      <h3>Suspension or end of service</h3>
+      <p>We may restrict abusive access and may discontinue an online feature or the live service for a genuine legal, security, provider, technical, or commercial reason. Where reasonably possible, we will give advance notice of a permanent material discontinuation. Installed local functionality may remain available where technically possible. Mandatory consumer rights remain unaffected.</p>
+
+      <h3>Independent product</h3>
+      <p>Unless expressly stated, FWF Live is not endorsed by or affiliated with any club, league, federation, or device manufacturer. Club names and other marks belong to their respective owners.</p>
+
+      <h3>Liability and consumer law</h3>
+      <p>To the maximum extent permitted by law, we are not responsible for indirect or consequential loss caused by ordinary service delay, third-party data error, provider outage, unsupported hardware, or misuse of the app. We do not exclude liability that cannot legally be excluded, including liability for fraud, wilful misconduct, or mandatory consumer protections. If local law gives you stronger rights, those rights prevail.</p>
+
+      <h3>Changes and contact</h3>
+      <p>We may update these terms for legal, security, technical, or service changes. The current version and effective date will remain on this page. Questions may be sent to <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>.</p>
+    </article>
+
+    <article class="legal-card compact" id="other-faces">
+      <p class="section-number">03</p>
+      <h2>Other Watch Faces</h2>
+      <p>The following BE Engineering Wear OS watch faces run locally and do not use the FWF Live service: Aureon Chronograph 01, Celestine Reserve 01, Circadia Annual 01, Electric Stage 01, Lumen Arc 01, Noir Meridian 01, Vinyl Pulse 01, and Backstage Console 01.</p>
+      <p>They do not use accounts, analytics, ads, tracking, or developer-operated servers. Optional complications such as steps, date, and battery are supplied by Wear OS and remain on the device.</p>
+    </article>
   </main>
+
+  <footer>
+    <span>FWF Live · BE Engineering</span>
+    <a href="mailto:vahapunlu@gmail.com">Contact</a>
+  </footer>
 </body>
 </html>

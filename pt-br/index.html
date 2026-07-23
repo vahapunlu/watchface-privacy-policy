@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de Privacidade e Termos de Serviço do FWF Live e dos mostradores da BE Engineering.">
+  <title>FWF Live — Privacidade e Termos de Serviço</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Informações legais do FWF Live">
+      <img src="../fwf-icon.png" width="52" height="52" alt="">
+      <span><strong>FWF Live</strong><small>BE Engineering</small></span>
+    </a>
+    <nav class="languages" aria-label="Idioma">
+      <a href="../">EN</a>
+      <a href="../tr/">TR</a>
+      <a aria-current="page" href="./">PT-BR</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Informações legais</p>
+      <h1>Privacidade clara.<br>Serviço ao vivo definido.</h1>
+      <p class="lede">Explicamos em linguagem simples quais informações o FWF Live processa, o que permanece apenas nos seus dispositivos e como os recursos de futebol ao vivo são fornecidos.</p>
+      <p class="updated">Vigência e última atualização: 23 de julho de 2026</p>
+      <nav class="section-nav" aria-label="Seções da página">
+        <a href="#privacy">Política de Privacidade</a>
+        <a href="#terms">Termos de Serviço</a>
+        <a href="#other-faces">Outros Mostradores</a>
+      </nav>
+    </section>
+
+    <article class="legal-card" id="privacy">
+      <p class="section-number">01</p>
+      <h2>Política de Privacidade</h2>
+
+      <h3>Quem somos e o que esta política abrange</h3>
+      <p>A BE Engineering (“nós”) fornece o FWF Live: Football Watch Faces, incluindo o app Android para celular, o app e os mostradores para Wear OS, o serviço de futebol ao vivo e os recursos relacionados. O nome do pacote do FWF Live é <code>studio.vahap.azimuth01</code>. Esta política também abrange os mostradores exclusivamente locais listados em <a href="#other-faces">Outros Mostradores</a>.</p>
+      <p>Dúvidas sobre privacidade podem ser enviadas para <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>.</p>
+
+      <h3>Informações mantidas no celular e no relógio</h3>
+      <ul>
+        <li>Seu time escolhido, mensagem personalizada do mostrador, idioma do app e preferência de comemoração de gol são armazenados localmente.</li>
+        <li>Sua mensagem e preferências passam entre o celular e o relógio pareados pelo Google Wear Data Layer. Nós não as recebemos em nossos servidores.</li>
+        <li>O relógio mantém um registro local circular com até 80 eventos de estado de partida. Ele pode incluir o identificador da partida, o horário do evento, se a tela estava ativa ou ociosa, o estado da permissão de notificações e se uma comemoração foi aberta. Não contém conta, nome, dados de contato, identificador de publicidade ou localização precisa. O celular pareado pode solicitar esse relatório ao relógio para diagnóstico.</li>
+        <li>Passos, frequência cardíaca, bateria, clima, alarme e dados semelhantes de complicações são fornecidos pelo Wear OS e permanecem no dispositivo. Não enviamos nem armazenamos essas informações em nossos servidores.</li>
+      </ul>
+
+      <h3>Informações processadas ao usar recursos ao vivo</h3>
+      <p>As solicitações de tabela de jogos, classificação, detalhes de partidas e estado ao vivo chegam ao nosso serviço na Cloudflare. A solicitação identifica o time ou a competição consultada e pode incluir metadados comuns de rede e segurança, como endereço IP, horário, rota, estado da resposta e informações técnicas do cliente. Não criamos contas nem perfis individuais de visualização a partir dessas solicitações.</p>
+      <p>Os registros técnicos do Worker são usados para segurança, confiabilidade e diagnóstico e, quando ativados, são mantidos por no máximo sete dias. Os registros de partidas, jogos, classificação e eventos armazenados pelo serviço descrevem futebol, não usuários individuais.</p>
+
+      <h3>Notificações de gol</h3>
+      <p>O FWF Live usa o Firebase Cloud Messaging (FCM). O Google pode criar um identificador da instância do app e um token de registro, além de processar o tópico do time escolhido no relógio para entregar mensagens. Nosso backend envia mensagens para tópicos públicos de times e não recebe nem armazena tokens individuais de dispositivos. Notificações e comemorações podem ser desativadas a qualquer momento.</p>
+
+      <h3>Por que processamos informações</h3>
+      <p>Processamos as informações limitadas acima para fornecer os recursos de partida solicitados, entregar notificações do time, proteger e manter o serviço, diagnosticar falhas e cumprir obrigações legais. Quando aplicável, essas atividades se baseiam na execução do serviço digital solicitado, em nosso interesse legítimo de operá-lo com segurança e na sua permissão para notificações opcionais.</p>
+
+      <h3>Prestadores de serviço</h3>
+      <ul>
+        <li><strong>Cloudflare</strong> hospeda e protege o serviço de dados ao vivo.</li>
+        <li><strong>Google Wear OS e Wear Data Layer</strong> conectam celular e relógio e fornecem complicações do sistema.</li>
+        <li><strong>Google Firebase Cloud Messaging</strong> entrega notificações dos tópicos de times.</li>
+        <li><strong>SportMonks</strong> fornece dados de futebol ao nosso backend. Recebe solicitações do nosso servidor, não sua mensagem personalizada nem preferências locais.</li>
+        <li><strong>Google Play</strong> processa instalação, licenciamento, compras e reembolsos de acordo com seus próprios termos e política de privacidade.</li>
+      </ul>
+      <p>Não vendemos dados pessoais, não exibimos anúncios e não usamos SDKs de publicidade nem análises de terceiros no FWF Live.</p>
+
+      <h3>Retenção e exclusão</h3>
+      <p>As preferências locais permanecem até serem substituídas, os dados do app serem apagados ou o app ser desinstalado. Os eventos de diagnóstico são sobrescritos automaticamente após 80 entradas e excluídos quando os dados do app do relógio são apagados ou ele é desinstalado. Não mantemos conta de usuário FWF nem perfil de usuário no servidor que exija um processo de exclusão de conta.</p>
+      <p>Os registros técnicos da Cloudflare, quando ativados, são mantidos por até sete dias. Dados agregados de futebol podem ser mantidos para operação do serviço e apresentação de partidas anteriores, pois não são vinculados a um usuário individual.</p>
+
+      <h3>Segurança e processamento internacional</h3>
+      <p>Usamos conexões HTTPS criptografadas e limitamos o processamento ao necessário para o serviço. Nossos fornecedores podem processar informações fora do seu país, sob suas salvaguardas contratuais e legais. Nenhum serviço de internet pode garantir segurança absoluta.</p>
+
+      <h3>Suas escolhas e direitos</h3>
+      <p>Você pode desativar notificações, trocar de time, apagar os dados do app ou desinstalá-lo. Dependendo de onde mora, pode ter direitos de acesso, correção, exclusão, restrição ou oposição ao processamento e de reclamação a uma autoridade de proteção de dados. Como não mantemos contas nem perfis de usuário no servidor, talvez não seja possível relacionar registros técnicos comuns a você sem informações adicionais.</p>
+
+      <h3>Crianças</h3>
+      <p>O FWF Live é um produto de personalização de futebol para o público geral e não é direcionado a crianças abaixo da idade mínima de consentimento digital em seu país. Não coletamos conscientemente informações pessoais de crianças.</p>
+
+      <h3>Alterações nesta política</h3>
+      <p>Publicaremos alterações nesta página e atualizaremos a data acima. Mudanças relevantes na forma como informações pessoais são processadas serão comunicadas com maior destaque quando isso for razoavelmente possível.</p>
+    </article>
+
+    <article class="legal-card" id="terms">
+      <p class="section-number">02</p>
+      <h2>Termos de Serviço</h2>
+
+      <h3>O serviço</h3>
+      <p>O FWF Live combina mostradores de futebol instalados localmente com tabela de jogos, classificação, eventos, placar ao vivo, estado de dia de jogo e notificações opcionais de gol. Alguns recursos exigem celular compatível, relógio Wear OS, serviços Google, conexão com a internet, competição suportada e versão atual do app.</p>
+
+      <aside class="notice">
+        <strong>Disponibilidade e manutenção do serviço ao vivo</strong>
+        <p>Podemos limitar, pausar ou suspender temporariamente os recursos de dados ao vivo para manutenção planejada ou emergencial, trabalhos de segurança, cumprimento da lei, verificação de integridade dos dados, falha de provedor ou rede, proteção de capacidade ou reparo técnico. A suspensão pode continuar pelo tempo razoavelmente necessário para concluir o trabalho ou resolver sua causa. Empregaremos esforços razoáveis para reduzir a interrupção e, quando possível, avisaremos sobre manutenção planejada. Durante a pausa, mostradores instalados e funções locais podem continuar ativos, enquanto placares, jogos, classificação, eventos e notificações podem ficar indisponíveis, atrasados ou desatualizados.</p>
+        <p>Esta cláusula não autoriza a retirada arbitrária de funcionalidades essenciais pagas e não exclui medidas ou direitos obrigatórios do consumidor previstos na lei aplicável.</p>
+      </aside>
+
+      <h3>Horário e precisão dos dados ao vivo</h3>
+      <p>Os dados de futebol vêm de terceiros e podem atrasar, estar incompletos, ser corrigidos, ter uma partida abandonada ou ficar indisponíveis. Um placar ou evento pode mudar depois da primeira exibição, inclusive após VAR ou revisão oficial. O FWF Live é um produto de informação e personalização para torcedores; não é um registro oficial e não deve ser usado para apostas, decisões financeiras, emergências ou qualquer finalidade que exija precisão garantida em tempo real. Consulte uma fonte oficial da competição ou do clube quando a precisão for essencial.</p>
+
+      <h3>Times, competições e recursos suportados</h3>
+      <p>A cobertura depende do acesso ao provedor de dados, compatibilidade técnica, direitos, calendário e capacidade do serviço. Podemos adicionar, remover ou alterar times, competições, apresentação ou recursos auxiliares por um motivo técnico, legal, de segurança, de fornecedor ou operacional válido. Não reduziremos materialmente funcionalidades pagas sem considerar os direitos aplicáveis do consumidor e, quando razoavelmente possível, fornecer aviso.</p>
+
+      <h3>Compras e reembolsos</h3>
+      <p>As compras são processadas pelo Google Play e seguem seus processos de pagamento e reembolso. A compra concede uma licença pessoal, revogável, não exclusiva e intransferível para usar o app em dispositivos compatíveis associados à sua conta. Ela não transfere a propriedade do software, dados de futebol, marcas de clubes ou outra propriedade intelectual. Nada nestes termos limita direitos de reembolso, reparo, redução de preço, encerramento, garantia ou conformidade que não possam ser legalmente excluídos.</p>
+
+      <h3>Atualizações e compatibilidade</h3>
+      <p>Android, Wear OS, serviços Google e fabricantes podem alterar suas plataformas. Podemos fornecer atualizações necessárias para segurança, compatibilidade, integridade dos dados ou continuidade do serviço. Deixar de instalar uma atualização necessária e comunicada pode afetar recursos por motivos fora de nosso controle. Não garantimos suporte indefinido a todos os dispositivos, versões de sistema ou serviços de terceiros.</p>
+
+      <h3>Seu uso do FWF Live</h3>
+      <p>Você é responsável pelo texto personalizado exibido no próprio relógio. Não deve usar o serviço ilegalmente, interferir em seu funcionamento, sondar sistemas protegidos, automatizar volumes abusivos de solicitações, contornar controles de acesso, redistribuir dados de futebol protegidos ou fazer engenharia reversa, exceto quando a lei aplicável permitir expressamente.</p>
+
+      <h3>Suspensão ou encerramento do serviço</h3>
+      <p>Podemos restringir acesso abusivo e encerrar um recurso online ou o serviço ao vivo por um motivo legal, de segurança, de fornecedor, técnico ou comercial genuíno. Quando razoavelmente possível, avisaremos previamente sobre um encerramento permanente e relevante. Funções locais instaladas poderão permanecer disponíveis quando tecnicamente possível. Os direitos obrigatórios do consumidor permanecem inalterados.</p>
+
+      <h3>Produto independente</h3>
+      <p>Salvo indicação expressa, o FWF Live não é endossado por nem afiliado a clubes, ligas, federações ou fabricantes de dispositivos. Nomes de clubes e outras marcas pertencem aos respectivos titulares.</p>
+
+      <h3>Responsabilidade e direito do consumidor</h3>
+      <p>Na máxima extensão permitida por lei, não somos responsáveis por perdas indiretas ou consequenciais causadas por atraso comum do serviço, erro de dados de terceiros, falha de fornecedor, hardware não suportado ou uso indevido do app. Não excluímos responsabilidade que não possa ser legalmente excluída, incluindo fraude, conduta dolosa ou proteções obrigatórias do consumidor. Se a lei local oferecer direitos mais fortes, esses direitos prevalecem.</p>
+
+      <h3>Alterações e contato</h3>
+      <p>Podemos atualizar estes termos em razão de mudanças legais, de segurança, técnicas ou do serviço. A versão atual e a data de vigência permanecerão nesta página. Dúvidas podem ser enviadas para <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>.</p>
+    </article>
+
+    <article class="legal-card compact" id="other-faces">
+      <p class="section-number">03</p>
+      <h2>Outros Mostradores</h2>
+      <p>Os seguintes mostradores Wear OS da BE Engineering funcionam localmente e não usam o serviço FWF Live: Aureon Chronograph 01, Celestine Reserve 01, Circadia Annual 01, Electric Stage 01, Lumen Arc 01, Noir Meridian 01, Vinyl Pulse 01 e Backstage Console 01.</p>
+      <p>Eles não usam contas, análises, anúncios, rastreamento nem servidores operados pelo desenvolvedor. Complicações opcionais como passos, data e bateria são fornecidas pelo Wear OS e permanecem no dispositivo.</p>
+    </article>
+  </main>
+
+  <footer>
+    <span>FWF Live · BE Engineering</span>
+    <a href="mailto:vahapunlu@gmail.com">Contato</a>
+  </footer>
+</body>
+</html>
