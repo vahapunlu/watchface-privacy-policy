@@ -59,6 +59,9 @@
       <h3>Gol bildirimleri</h3>
       <p>FWF Live, Firebase Cloud Messaging (FCM) kullanır. Google, mesajların ulaştırılması için bir Firebase kurulum kimliği, uygulama örneği kimliği ve kayıt belirteci oluşturabilir ve saatin seçtiği takım konusunu işleyebilir. Backend’imiz bildirimleri herkese açık takım konularına gönderir; bireysel cihaz kayıt belirteçlerini almaz veya saklamaz. Gol bildirimleri ve kutlamalar istenildiği zaman kapatılabilir.</p>
 
+      <h3>Çökme ve kararlılık tanılaması</h3>
+      <p>Yayın sürümleri, çökmeleri tespit etmek ve kararlılığı iyileştirmek için Firebase Crashlytics kullanır. Crashlytics; çökme günlüklerini, yığın izlerini, ilgili uygulama ve cihaz durumunu, uygulama sürümünü, cihaz modelini, işletim sistemi bilgisini ve Firebase veya Crashlytics kurulum kimliğini işleyebilir. Takım seçimini, kişisel saat mesajını, hesap bilgilerini, reklam kimliğini veya hassas konumu bu raporlara eklemeyiz. Crashlytics verileri aktarım sırasında şifrelenir ve Firebase tarafından genel olarak 90 gün saklanır.</p>
+
       <h3>Bilgileri neden işliyoruz?</h3>
       <p>Yukarıdaki sınırlı bilgileri talep edilen maç özelliklerini sunmak, takım bildirimlerini ulaştırmak, hizmeti güvenli biçimde çalıştırmak, arızaları teşhis etmek ve yasal yükümlülüklere uymak için işleriz. Uygulanabildiği ölçüde bu işlemler; talep edilen dijital hizmetin sunulmasına, hizmeti güvenli çalıştırmaya ilişkin meşru menfaatimize ve isteğe bağlı bildirimler için verdiğin izne dayanır.</p>
 
@@ -67,14 +70,16 @@
         <li><strong>Cloudflare</strong>, canlı veri hizmetini barındırır ve korur.</li>
         <li><strong>Google Wear OS ve Wear Data Layer</strong>, telefon ile saati bağlar ve sistem komplikasyonlarını sağlar.</li>
         <li><strong>Google Firebase Cloud Messaging</strong>, takım konusu bildirimlerini ulaştırır.</li>
+        <li><strong>Google Firebase Crashlytics</strong>, yayın sürümlerindeki çökme ve kararlılık tanılamalarını işler.</li>
         <li><strong>SportMonks</strong>, backend’imize futbol karşılaşması verisi sağlar. Kişisel mesajın veya yerel tercihlerin değil, sunucu tarafındaki veri isteklerinin muhatabıdır.</li>
         <li><strong>Google Play</strong>, kurulum, lisanslama, satın alma ve iadeleri kendi koşulları ve gizlilik politikası kapsamında işler.</li>
       </ul>
-      <p>FWF Live’da kişisel veri satmayız; reklam göstermez, reklam SDK’sı veya üçüncü taraf analiz aracı kullanmayız.</p>
+      <p>FWF Live’da kişisel veri satmayız; reklam göstermez, reklam SDK’sı veya davranışsal analiz aracı kullanmayız. Crashlytics yalnızca çökme ve kararlılık tanılaması için kullanılır.</p>
 
       <h3>Saklama ve silme</h3>
       <p>Yerel tercihler değiştirilene, uygulama verisi temizlenene veya uygulama kaldırılana kadar kalır. Tanılama kayıtları 80 girdiden sonra otomatik olarak eski kayıtların üzerine yazılır; saat uygulamasının verisi temizlendiğinde veya uygulama kaldırıldığında silinir. FWF kullanıcı hesabı ya da hesap silme işlemi gerektiren sunucu taraflı bir kullanıcı profili tutmayız.</p>
       <p>Cloudflare teknik kayıtları etkin olduklarında en fazla yedi gün saklanır. Toplu futbol verileri bireysel bir kullanıcıyla ilişkili olmadığından, hizmetin işletilmesi ve geçmiş maçların gösterilmesi için tutulabilir.</p>
+      <p>Firebase Crashlytics raporları, Firebase hizmet politikaları kapsamında genel olarak 90 gün saklanır.</p>
       <p>Satın alma doğrulama kayıtları, satın alma hakkı geçerliyken ve sonrasında iade, iptal, dolandırıcılığı önleme, uyuşmazlık çözümü ve yasal yükümlülükler için makul ölçüde gerektiği sürece saklanabilir. İzin verilen durumlarda bu kayıtlarla ilgili silme talebini <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a> adresine gönderebilirsin; yasaların veya ödeme kayıtlarının tutulmasını gerektirdiği bilgiler saklanabilir.</p>
 
       <h3 id="data-deletion">Veri silme talebi</h3>

@@ -59,6 +59,9 @@
       <h3>Notificações de gol</h3>
       <p>O FWF Live usa o Firebase Cloud Messaging (FCM). O Google pode criar um identificador de instalação do Firebase, um identificador da instância do app e um token de registro, além de processar o tópico do time escolhido no relógio para entregar mensagens. Nosso backend envia mensagens para tópicos públicos de times e não recebe nem armazena tokens individuais de dispositivos. Notificações e comemorações podem ser desativadas a qualquer momento.</p>
 
+      <h3>Diagnóstico de falhas e estabilidade</h3>
+      <p>As versões publicadas usam o Firebase Crashlytics para detectar falhas e melhorar a estabilidade. O Crashlytics pode processar registros de falhas, rastreamentos de pilha, estados relevantes do app e do dispositivo, versão do app, modelo do dispositivo, informações do sistema operacional e um identificador de instalação do Firebase ou Crashlytics. Não adicionamos a esses relatórios o time escolhido, a mensagem personalizada do mostrador, dados de conta, identificador de publicidade nem localização precisa. Os dados do Crashlytics são criptografados em trânsito e geralmente mantidos pelo Firebase por 90 dias.</p>
+
       <h3>Por que processamos informações</h3>
       <p>Processamos as informações limitadas acima para fornecer os recursos de partida solicitados, entregar notificações do time, proteger e manter o serviço, diagnosticar falhas e cumprir obrigações legais. Quando aplicável, essas atividades se baseiam na execução do serviço digital solicitado, em nosso interesse legítimo de operá-lo com segurança e na sua permissão para notificações opcionais.</p>
 
@@ -67,14 +70,16 @@
         <li><strong>Cloudflare</strong> hospeda e protege o serviço de dados ao vivo.</li>
         <li><strong>Google Wear OS e Wear Data Layer</strong> conectam celular e relógio e fornecem complicações do sistema.</li>
         <li><strong>Google Firebase Cloud Messaging</strong> entrega notificações dos tópicos de times.</li>
+        <li><strong>Google Firebase Crashlytics</strong> processa diagnósticos de falhas e estabilidade das versões publicadas.</li>
         <li><strong>SportMonks</strong> fornece dados de futebol ao nosso backend. Recebe solicitações do nosso servidor, não sua mensagem personalizada nem preferências locais.</li>
         <li><strong>Google Play</strong> processa instalação, licenciamento, compras e reembolsos de acordo com seus próprios termos e política de privacidade.</li>
       </ul>
-      <p>Não vendemos dados pessoais, não exibimos anúncios e não usamos SDKs de publicidade nem análises de terceiros no FWF Live.</p>
+      <p>Não vendemos dados pessoais, não exibimos anúncios e não usamos SDKs de publicidade nem análises comportamentais no FWF Live. O Crashlytics é usado apenas para diagnóstico de falhas e estabilidade.</p>
 
       <h3>Retenção e exclusão</h3>
       <p>As preferências locais permanecem até serem substituídas, os dados do app serem apagados ou o app ser desinstalado. Os eventos de diagnóstico são sobrescritos automaticamente após 80 entradas e excluídos quando os dados do app do relógio são apagados ou ele é desinstalado. Não mantemos conta de usuário FWF nem perfil de usuário no servidor que exija um processo de exclusão de conta.</p>
       <p>Os registros técnicos da Cloudflare, quando ativados, são mantidos por até sete dias. Dados agregados de futebol podem ser mantidos para operação do serviço e apresentação de partidas anteriores, pois não são vinculados a um usuário individual.</p>
+      <p>Os relatórios do Firebase Crashlytics são geralmente mantidos por 90 dias de acordo com as políticas do serviço Firebase.</p>
       <p>Os registros de verificação de compras podem ser mantidos enquanto o direito de acesso for válido e, depois disso, pelo tempo razoavelmente necessário para reembolsos, cancelamentos, prevenção de fraude, resolução de disputas e obrigações legais. Quando permitido, você pode solicitar a exclusão desses registros pelo e-mail <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>; informações exigidas por lei ou por obrigações de registro de pagamentos podem ser mantidas.</p>
 
       <h3 id="data-deletion">Solicitação de exclusão de dados</h3>

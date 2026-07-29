@@ -59,6 +59,9 @@
       <h3>Torbenachrichtigungen</h3>
       <p>FWF Live nutzt Firebase Cloud Messaging (FCM). Google kann eine Firebase-Installationskennung, App-Instanzkennung und ein Registrierungstoken erstellen und das von der Uhr ausgewählte Team-Thema verarbeiten, um Nachrichten zuzustellen. Unser Backend sendet an öffentliche Team-Themen und erhält oder speichert keine individuellen Geräte-Registrierungstoken. Torbenachrichtigungen und Animationen können jederzeit deaktiviert werden.</p>
 
+      <h3>Absturz- und Stabilitätsdiagnose</h3>
+      <p>Release-Versionen verwenden Firebase Crashlytics, um Abstürze zu erkennen und die Stabilität zu verbessern. Crashlytics kann Absturzprotokolle, Stacktraces, relevante App- und Gerätezustände, App-Version, Gerätemodell, Betriebssysteminformationen sowie eine Firebase- oder Crashlytics-Installationskennung verarbeiten. Teamauswahl, eigener Zifferblatttext, Kontodaten, Werbe-ID und genauer Standort werden diesen Berichten von uns nicht hinzugefügt. Crashlytics-Daten werden bei der Übertragung verschlüsselt und von Firebase im Allgemeinen 90 Tage gespeichert.</p>
+
       <h3>Zwecke und Rechtsgrundlagen</h3>
       <p>Wir verarbeiten die oben beschriebenen begrenzten Informationen, um angeforderte Spielfunktionen bereitzustellen, Team-Benachrichtigungen zuzustellen, den Dienst sicher zu betreiben, Fehler zu diagnostizieren und rechtliche Pflichten zu erfüllen. Soweit anwendbar, beruht dies auf der Erfüllung des angeforderten digitalen Dienstes, unserem berechtigten Interesse am sicheren Betrieb und deiner Einwilligung für optionale Benachrichtigungen.</p>
 
@@ -67,14 +70,16 @@
         <li><strong>Cloudflare</strong> hostet und schützt den Live-Datendienst.</li>
         <li><strong>Google Wear OS und Wear Data Layer</strong> verbinden Smartphone und Uhr und stellen Systemkomplikationen bereit.</li>
         <li><strong>Google Firebase Cloud Messaging</strong> stellt Benachrichtigungen zu Team-Themen zu.</li>
+        <li><strong>Google Firebase Crashlytics</strong> verarbeitet Absturz- und Stabilitätsdiagnosen der Release-Versionen.</li>
         <li><strong>SportMonks</strong> liefert Fußballdaten an unser Backend. Der Anbieter erhält serverseitige Datenanfragen, aber nicht deinen eigenen Text oder deine lokalen Einstellungen.</li>
         <li><strong>Google Play</strong> verarbeitet Installation, Lizenzierung, Käufe und Erstattungen nach den eigenen Bedingungen und Datenschutzregeln.</li>
       </ul>
-      <p>FWF Live verkauft keine personenbezogenen Daten, zeigt keine Werbung, verwendet keine Werbe-SDKs und keine Analysewerkzeuge Dritter.</p>
+      <p>FWF Live verkauft keine personenbezogenen Daten, zeigt keine Werbung und verwendet weder Werbe-SDKs noch verhaltensbezogene Analysen. Crashlytics dient ausschließlich der Absturz- und Stabilitätsdiagnose.</p>
 
       <h3>Speicherung und Löschung</h3>
       <p>Lokale Einstellungen bleiben gespeichert, bis sie ersetzt, die App-Daten gelöscht oder die App deinstalliert wird. Diagnoseeinträge werden nach 80 Einträgen automatisch überschrieben und beim Löschen der Uhr-App-Daten oder bei Deinstallation entfernt. Wir führen kein FWF-Benutzerkonto und kein serverseitiges Nutzerprofil, das eine Kontolöschung erfordert.</p>
       <p>Technische Cloudflare-Protokolle werden, sofern aktiviert, bis zu sieben Tage gespeichert. Zusammengefasste Fußballdaten können für den Betrieb und die Anzeige vergangener Spiele gespeichert bleiben, da sie keiner Person zugeordnet sind.</p>
+      <p>Firebase-Crashlytics-Berichte werden gemäß den Firebase-Dienstrichtlinien im Allgemeinen 90 Tage gespeichert.</p>
       <p>Nachweise zur Kaufprüfung können während der Gültigkeit einer Berechtigung und danach so lange aufbewahrt werden, wie dies für Erstattungen, Kündigungen, Betrugsprävention, Streitbeilegung und rechtliche Pflichten angemessen erforderlich ist. Soweit zulässig, kannst du die Löschung unter <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a> verlangen; gesetzlich oder für Zahlungsnachweise erforderliche Angaben dürfen weiter gespeichert werden.</p>
 
       <h3 id="data-deletion">Löschung von Daten beantragen</h3>
