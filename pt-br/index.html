@@ -27,7 +27,7 @@
       <p class="eyebrow">Informações legais</p>
       <h1>Privacidade clara.<br>Serviço ao vivo definido.</h1>
       <p class="lede">Explicamos em linguagem simples quais informações o FWF Live processa, o que permanece apenas nos seus dispositivos e como os recursos de futebol ao vivo são fornecidos.</p>
-      <p class="updated">Vigência e última atualização: 27 de julho de 2026</p>
+      <p class="updated">Vigência e última atualização: 29 de julho de 2026</p>
       <nav class="section-nav" aria-label="Seções da página">
         <a href="#privacy">Política de Privacidade</a>
         <a href="#terms">Termos de Serviço</a>
@@ -40,7 +40,7 @@
       <h2>Política de Privacidade</h2>
 
       <h3>Quem somos e o que esta política abrange</h3>
-      <p>A BE Engineering (“nós”) fornece o FWF Live: Football Watch Faces, incluindo o app Android para celular, o app e os mostradores para Wear OS, o serviço de futebol ao vivo e os recursos relacionados. O nome do pacote do FWF Live é <code>studio.vahap.azimuth01</code>. Esta política também abrange os mostradores exclusivamente locais listados em <a href="#other-faces">Outros Mostradores</a>.</p>
+      <p>A BE Engineering (“nós”) fornece o FWF Live, incluindo apps para Android e iPhone, experiências para Wear OS e Apple Watch, painéis de times, serviço de futebol ao vivo e recursos relacionados. O pacote Android é <code>studio.vahap.azimuth01</code> e o identificador Apple é <code>com.fwflive.app</code>. Esta política também abrange os mostradores exclusivamente locais listados em <a href="#other-faces">Outros Mostradores</a>.</p>
       <p>Dúvidas sobre privacidade podem ser enviadas para <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>.</p>
 
       <h3>Informações mantidas no celular e no relógio</h3>
@@ -54,7 +54,7 @@
       <h3>Informações processadas ao usar recursos ao vivo</h3>
       <p>As solicitações de tabela de jogos, classificação, detalhes de partidas e estado ao vivo chegam ao nosso serviço na Cloudflare. A solicitação identifica o time ou a competição consultada e pode incluir metadados comuns de rede e segurança, como endereço IP, horário, rota, estado da resposta e informações técnicas do cliente. Não criamos contas nem perfis individuais de visualização a partir dessas solicitações.</p>
       <p>Os registros técnicos do Worker são usados para segurança, confiabilidade e diagnóstico e, quando ativados, são mantidos por no máximo sete dias. Os registros de partidas, jogos, classificação e eventos armazenados pelo serviço descrevem futebol, não usuários individuais.</p>
-      <p>Quando você compra um mostrador ou usa uma assinatura do FWF Live, o app envia o identificador e o tipo do produto e o token de compra do Google Play ao nosso serviço para verificar e restaurar o direito de acesso. A resposta de verificação do Google Play pode fornecer o identificador do pedido, o estado da assinatura e a data de expiração. Esses dados não incluem informações de cartão ou conta bancária. Nós os usamos apenas para liberar recursos adquiridos, aplicar reembolsos e cancelamentos, prevenir abuso e verificar o direito de acesso.</p>
+      <p>Quando você compra um painel de time ou usa uma assinatura do FWF Live, o app Android envia identificador, tipo do produto e token do Google Play; o app Apple envia a transação do StoreKit assinada criptograficamente pela Apple. Google Play ou Apple podem fornecer identificador da transação ou pedido, estado da assinatura, ambiente e expiração. Esses dados não incluem cartão ou conta bancária. Nós os usamos apenas para verificar e restaurar direitos, liberar recursos, aplicar reembolsos e cancelamentos e prevenir abuso.</p>
 
       <h3>Notificações de gol</h3>
       <p>O FWF Live usa o Firebase Cloud Messaging (FCM). O Google pode criar um identificador de instalação do Firebase, um identificador da instância do app e um token de registro, além de processar o tópico do time escolhido no relógio para entregar mensagens. Nosso backend envia mensagens para tópicos públicos de times e não recebe nem armazena tokens individuais de dispositivos. Notificações e comemorações podem ser desativadas a qualquer momento.</p>
@@ -73,6 +73,7 @@
         <li><strong>Google Firebase Crashlytics</strong> processa diagnósticos de falhas e estabilidade das versões publicadas.</li>
         <li><strong>SportMonks</strong> fornece dados de futebol ao nosso backend. Recebe solicitações do nosso servidor, não sua mensagem personalizada nem preferências locais.</li>
         <li><strong>Google Play</strong> processa instalação, licenciamento, compras e reembolsos de acordo com seus próprios termos e política de privacidade.</li>
+        <li><strong>Apple App Store e StoreKit</strong> processam instalação, compras, assinaturas, restaurações, cancelamentos e reembolsos nas plataformas Apple conforme os termos e a política de privacidade da Apple.</li>
       </ul>
       <p>Não vendemos dados pessoais, não exibimos anúncios e não usamos SDKs de publicidade nem análises comportamentais no FWF Live. O Crashlytics é usado apenas para diagnóstico de falhas e estabilidade.</p>
 
@@ -83,7 +84,7 @@
       <p>Os registros de verificação de compras podem ser mantidos enquanto o direito de acesso for válido e, depois disso, pelo tempo razoavelmente necessário para reembolsos, cancelamentos, prevenção de fraude, resolução de disputas e obrigações legais. Quando permitido, você pode solicitar a exclusão desses registros pelo e-mail <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>; informações exigidas por lei ou por obrigações de registro de pagamentos podem ser mantidas.</p>
 
       <h3 id="data-deletion">Solicitação de exclusão de dados</h3>
-      <p>Envie um e-mail para <a href="mailto:vahapunlu@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20exclus%C3%A3o%20de%20dados%20do%20FWF%20Live">vahapunlu@gmail.com</a> com o assunto “Solicitação de exclusão de dados do FWF Live” e inclua o identificador do pedido do Google Play para que possamos localizar a solicitação. Após a verificação, excluímos ou tornamos irreversivelmente anônimos o token de compra, o identificador do pedido e o registro de direito de acesso relacionado. Os registros de segurança são removidos automaticamente em até sete dias. Informações limitadas da transação podem ser mantidas pelo período exigido para reembolsos, prevenção de fraude, resolução de disputas ou obrigações legais de registro.</p>
+      <p>Envie um e-mail para <a href="mailto:vahapunlu@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20exclus%C3%A3o%20de%20dados%20do%20FWF%20Live">vahapunlu@gmail.com</a> com o assunto “Solicitação de exclusão de dados do FWF Live” e inclua o identificador do pedido do Google Play ou da transação Apple. Após a verificação, excluímos ou anonimizamos o token ou registro assinado, o identificador e o direito de acesso relacionado. Os registros de segurança são removidos automaticamente em até sete dias. Informações limitadas exigidas por lei podem ser mantidas.</p>
 
       <h3>Segurança e processamento internacional</h3>
       <p>Usamos conexões HTTPS criptografadas e limitamos o processamento ao necessário para o serviço. Nossos fornecedores podem processar informações fora do seu país, sob suas salvaguardas contratuais e legais. Nenhum serviço de internet pode garantir segurança absoluta.</p>
@@ -103,7 +104,7 @@
       <h2>Termos de Serviço</h2>
 
       <h3>O serviço</h3>
-      <p>O FWF Live combina mostradores de futebol instalados localmente com tabela de jogos, classificação, eventos, placar ao vivo, estado de dia de jogo e notificações opcionais de gol. Alguns recursos exigem celular compatível, relógio Wear OS, serviços Google, conexão com a internet, competição suportada e versão atual do app.</p>
+      <p>O FWF Live combina mostradores e painéis de times com jogos, classificação, eventos, placar ao vivo, estado de dia de jogo e notificações opcionais de gol. Alguns recursos exigem Android ou iPhone compatível, Wear OS ou Apple Watch, serviços da plataforma, internet, competição suportada e versão atual do app.</p>
 
       <aside class="notice">
         <strong>Disponibilidade e manutenção do serviço ao vivo</strong>
@@ -118,10 +119,10 @@
       <p>A cobertura depende do acesso ao provedor de dados, compatibilidade técnica, direitos, calendário e capacidade do serviço. Podemos adicionar, remover ou alterar times, competições, apresentação ou recursos auxiliares por um motivo técnico, legal, de segurança, de fornecedor ou operacional válido. Não reduziremos materialmente funcionalidades pagas sem considerar os direitos aplicáveis do consumidor e, quando razoavelmente possível, fornecer aviso.</p>
 
       <h3>Compras e reembolsos</h3>
-      <p>As compras são processadas pelo Google Play e seguem seus processos de pagamento e reembolso. A compra concede uma licença pessoal, revogável, não exclusiva e intransferível para usar o app em dispositivos compatíveis associados à sua conta. Ela não transfere a propriedade do software, dados de futebol, marcas de clubes ou outra propriedade intelectual. Nada nestes termos limita direitos de reembolso, reparo, redução de preço, encerramento, garantia ou conformidade que não possam ser legalmente excluídos.</p>
+      <p>As compras são processadas pelo Google Play ou Apple App Store e seguem os processos de pagamento, renovação, cancelamento e reembolso da loja aplicável. Assinaturas renováveis continuam até serem canceladas na conta da loja. A compra concede uma licença pessoal, revogável, não exclusiva e intransferível. Direitos obrigatórios do consumidor permanecem inalterados.</p>
 
       <h3>Atualizações e compatibilidade</h3>
-      <p>Android, Wear OS, serviços Google e fabricantes podem alterar suas plataformas. Podemos fornecer atualizações necessárias para segurança, compatibilidade, integridade dos dados ou continuidade do serviço. Deixar de instalar uma atualização necessária e comunicada pode afetar recursos por motivos fora de nosso controle. Não garantimos suporte indefinido a todos os dispositivos, versões de sistema ou serviços de terceiros.</p>
+      <p>Android, iOS, Wear OS, watchOS, serviços Google e Apple e fabricantes podem alterar suas plataformas. Podemos fornecer atualizações necessárias para segurança, compatibilidade, integridade ou continuidade. Não instalar uma atualização necessária pode afetar recursos. Não garantimos suporte indefinido a todos os dispositivos, sistemas ou serviços.</p>
 
       <h3>Seu uso do FWF Live</h3>
       <p>Você é responsável pelo texto personalizado exibido no próprio relógio. Não deve usar o serviço ilegalmente, interferir em seu funcionamento, sondar sistemas protegidos, automatizar volumes abusivos de solicitações, contornar controles de acesso, redistribuir dados de futebol protegidos ou fazer engenharia reversa, exceto quando a lei aplicável permitir expressamente.</p>

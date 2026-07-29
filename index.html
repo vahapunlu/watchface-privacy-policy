@@ -27,7 +27,7 @@
       <p class="eyebrow">Legal information</p>
       <h1>Privacy, explained.<br>Live service, defined.</h1>
       <p class="lede">Plain-language information about what FWF Live processes, what stays on your devices, and how live football features are provided.</p>
-      <p class="updated">Effective and last updated: July 27, 2026</p>
+      <p class="updated">Effective and last updated: July 29, 2026</p>
       <nav class="section-nav" aria-label="Page sections">
         <a href="#privacy">Privacy Policy</a>
         <a href="#terms">Service Terms</a>
@@ -40,7 +40,7 @@
       <h2>Privacy Policy</h2>
 
       <h3>Who we are and what this policy covers</h3>
-      <p>BE Engineering (“we”, “us”) provides FWF Live: Football Watch Faces, including its Android phone app, Wear OS app and watch faces, live football service, and related features. The FWF Live package name is <code>studio.vahap.azimuth01</code>. This policy also covers the local-only watch faces listed under <a href="#other-faces">Other Watch Faces</a>.</p>
+      <p>BE Engineering (“we”, “us”) provides FWF Live, including its Android and iPhone apps, Wear OS and Apple Watch experiences, football team panels, live football service, and related features. The Android package name is <code>studio.vahap.azimuth01</code> and the Apple bundle identifier is <code>com.fwflive.app</code>. This policy also covers the local-only watch faces listed under <a href="#other-faces">Other Watch Faces</a>.</p>
       <p>Privacy questions may be sent to <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>.</p>
 
       <h3>Information kept on your phone and watch</h3>
@@ -54,7 +54,7 @@
       <h3>Information processed when live features are used</h3>
       <p>Requests for fixtures, standings, match details, and live status reach our service on Cloudflare. The request identifies the requested team or competition and may include ordinary network and security metadata such as IP address, request time, route, response status, and technical client information. We do not create user accounts or build individual viewing profiles from these requests.</p>
       <p>Technical Worker logs are used for security, reliability, and fault diagnosis and, where enabled, are retained for no more than seven days. Match, fixture, standing, and event records stored by our service describe football matches, not individual users.</p>
-      <p>When you buy a watch face or use an FWF Live subscription, the app sends the product identifier, product type, and Google Play purchase token to our service to verify and restore your entitlement. Google Play’s verification response may provide an order identifier, subscription status, and expiry time. This data does not include payment-card or bank details. We use it only to unlock purchased features, apply refunds and cancellations, prevent abuse, and verify the entitlement.</p>
+      <p>When you buy a team panel or use an FWF Live subscription, the Android app sends the product identifier, product type, and Google Play purchase token to our service. The Apple app sends Apple’s cryptographically signed StoreKit transaction. Google Play or Apple may provide a transaction or order identifier, subscription status, environment, and expiry time. This data does not include payment-card or bank details. We use it only to verify and restore entitlements, unlock purchased features, apply refunds and cancellations, and prevent abuse.</p>
 
       <h3>Goal notifications</h3>
       <p>FWF Live uses Firebase Cloud Messaging (FCM). Google may create a Firebase installation identifier, app-instance identifier, and registration token and process the team topic selected by the watch to deliver messages. Our backend sends messages to public team topics and does not receive or store individual device registration tokens. Goal notifications and celebrations can be disabled at any time.</p>
@@ -73,6 +73,7 @@
         <li><strong>Google Firebase Crashlytics</strong> processes crash and stability diagnostics for release versions.</li>
         <li><strong>SportMonks</strong> supplies football match data to our backend. It receives server-side data requests, not your custom message or local preferences.</li>
         <li><strong>Google Play</strong> processes installation, licensing, purchases, and refunds under Google’s own terms and privacy policy.</li>
+        <li><strong>Apple App Store and StoreKit</strong> process Apple-platform installation, purchases, subscriptions, restorations, cancellations, and refunds under Apple’s own terms and privacy policy.</li>
       </ul>
       <p>We do not sell personal data, show advertising, use advertising SDKs, or use behavioral analytics in FWF Live. Crashlytics is used only for crash and stability diagnostics.</p>
 
@@ -83,7 +84,7 @@
       <p>Purchase-verification records may be retained while an entitlement remains valid and afterward for as long as reasonably needed for refunds, cancellations, fraud prevention, dispute resolution, and legal obligations. Where permitted, you may request deletion of these records at <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a>; information required by law or payment-record obligations may be retained.</p>
 
       <h3 id="data-deletion">Requesting data deletion</h3>
-      <p>Email <a href="mailto:vahapunlu@gmail.com?subject=FWF%20Live%20data%20deletion%20request">vahapunlu@gmail.com</a> with the subject “FWF Live data deletion request” and include your Google Play order identifier so we can match the request. After verification, we delete or irreversibly anonymize the purchase token, order identifier, and associated entitlement record. Security logs are automatically removed within seven days. Limited transaction information may be retained for as long as required for refunds, fraud prevention, dispute resolution, or legal record-keeping duties.</p>
+      <p>Email <a href="mailto:vahapunlu@gmail.com?subject=FWF%20Live%20data%20deletion%20request">vahapunlu@gmail.com</a> with the subject “FWF Live data deletion request” and include your Google Play order identifier or Apple transaction identifier so we can match the request. After verification, we delete or irreversibly anonymize the purchase token or signed-transaction record, order or transaction identifier, and associated entitlement record. Security logs are automatically removed within seven days. Limited transaction information may be retained for as long as required for refunds, fraud prevention, dispute resolution, or legal record-keeping duties.</p>
 
       <h3>Security and international processing</h3>
       <p>We use encrypted HTTPS connections and limit processing to what is needed for the service. Our providers may process information in countries other than yours under their contractual and legal safeguards. No internet service can guarantee absolute security.</p>
@@ -103,7 +104,7 @@
       <h2>Service Terms</h2>
 
       <h3>The service</h3>
-      <p>FWF Live combines locally installed football watch faces with online fixtures, standings, match events, live scores, match-day status, and optional goal notifications. Some features require a compatible phone, Wear OS watch, Google services, internet connection, supported competition, and current app version.</p>
+      <p>FWF Live combines football watch faces and team panels with online fixtures, standings, match events, live scores, match-day status, and optional goal notifications. Some features require a compatible Android phone or iPhone, Wear OS watch or Apple Watch, relevant platform services, internet connection, supported competition, and current app version.</p>
 
       <aside class="notice">
         <strong>Live-service availability and maintenance</strong>
@@ -118,10 +119,10 @@
       <p>Coverage depends on data-provider access, technical compatibility, rights, scheduling, and service capacity. We may add, remove, or change teams, competitions, presentation, or supporting features for a valid technical, legal, security, provider, or operational reason. We will not materially reduce paid functionality without considering applicable consumer rights and, where reasonably possible, providing notice.</p>
 
       <h3>Purchases and refunds</h3>
-      <p>Purchases are processed by Google Play and are subject to its payment and refund processes. A purchase grants a personal, revocable, non-exclusive, non-transferable license to use the app on compatible devices associated with your account. It does not transfer ownership of the software, football data, club marks, or other intellectual property. Nothing in these terms limits refund, repair, price-reduction, termination, guarantee, or conformity rights that cannot lawfully be excluded.</p>
+      <p>Purchases are processed by Google Play or the Apple App Store and are subject to the applicable store’s payment, renewal, cancellation, and refund processes. Auto-renewable subscriptions continue until cancelled in the applicable store account. A purchase grants a personal, revocable, non-exclusive, non-transferable license to use the app on compatible devices associated with your account. It does not transfer ownership of the software, football data, club marks, or other intellectual property. Nothing in these terms limits mandatory consumer rights.</p>
 
       <h3>Updates and compatibility</h3>
-      <p>Android, Wear OS, Google services, and device manufacturers may change their platforms. We may provide updates needed for security, compatibility, data integrity, or continued operation. Failure to install a notified necessary update may affect features for reasons outside our control. We do not guarantee support for every device, operating-system version, or third-party service indefinitely.</p>
+      <p>Android, iOS, Wear OS, watchOS, Google and Apple services, and device manufacturers may change their platforms. We may provide updates needed for security, compatibility, data integrity, or continued operation. Failure to install a notified necessary update may affect features for reasons outside our control. We do not guarantee support for every device, operating-system version, or third-party service indefinitely.</p>
 
       <h3>Your use of FWF Live</h3>
       <p>You are responsible for custom text placed on your own watch and must not use the service unlawfully, interfere with its operation, probe protected systems, automate abusive request volumes, bypass access controls, redistribute protected football data, or reverse engineer the app except where applicable law expressly allows it.</p>

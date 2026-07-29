@@ -27,7 +27,7 @@
       <p class="eyebrow">Yasal bilgiler</p>
       <h1>Gizlilik açık.<br>Canlı hizmet tanımlı.</h1>
       <p class="lede">FWF Live’ın hangi bilgileri işlediğini, nelerin yalnızca cihazlarında kaldığını ve canlı futbol özelliklerinin nasıl sunulduğunu sade bir dille açıklıyoruz.</p>
-      <p class="updated">Yürürlük ve son güncelleme: 27 Temmuz 2026</p>
+      <p class="updated">Yürürlük ve son güncelleme: 29 Temmuz 2026</p>
       <nav class="section-nav" aria-label="Sayfa bölümleri">
         <a href="#privacy">Gizlilik Politikası</a>
         <a href="#terms">Hizmet Koşulları</a>
@@ -40,7 +40,7 @@
       <h2>Gizlilik Politikası</h2>
 
       <h3>Biz kimiz ve bu politika neleri kapsar?</h3>
-      <p>BE Engineering (“biz”), Android telefon uygulaması, Wear OS uygulaması ve saat yüzleri, canlı futbol hizmeti ve ilgili özellikleri içeren FWF Live: Football Watch Faces ürününü sunar. FWF Live paket adı <code>studio.vahap.azimuth01</code> şeklindedir. Bu politika, <a href="#other-faces">Diğer Saat Yüzleri</a> bölümünde listelenen yalnızca yerel çalışan saat yüzlerini de kapsar.</p>
+      <p>BE Engineering (“biz”); Android ve iPhone uygulamalarını, Wear OS ve Apple Watch deneyimlerini, futbol takım panellerini, canlı futbol hizmetini ve ilgili özellikleri içeren FWF Live ürününü sunar. Android paket adı <code>studio.vahap.azimuth01</code>, Apple paket kimliği <code>com.fwflive.app</code> şeklindedir. Bu politika, <a href="#other-faces">Diğer Saat Yüzleri</a> bölümünde listelenen yalnızca yerel çalışan saat yüzlerini de kapsar.</p>
       <p>Gizlilikle ilgili sorularını <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a> adresine gönderebilirsin.</p>
 
       <h3>Telefonunda ve saatinde saklanan bilgiler</h3>
@@ -54,7 +54,7 @@
       <h3>Canlı özellikler kullanıldığında işlenen bilgiler</h3>
       <p>Fikstür, puan durumu, maç ayrıntısı ve canlı durum istekleri Cloudflare üzerindeki hizmetimize ulaşır. İstek, talep edilen takım veya ligi belirtir; IP adresi, istek zamanı, yol, yanıt durumu ve teknik istemci bilgisi gibi olağan ağ ve güvenlik verilerini içerebilir. Bu isteklerden kullanıcı hesabı oluşturmayız veya kişisel izleme profili çıkarmayız.</p>
       <p>Teknik Worker kayıtları güvenlik, güvenilirlik ve hata teşhisi için kullanılır ve etkin olduklarında en fazla yedi gün saklanır. Hizmetimizde tutulan maç, fikstür, puan durumu ve olay kayıtları futbol karşılaşmalarını anlatır; bireysel kullanıcılarla ilişkili değildir.</p>
-      <p>Bir saat yüzü satın aldığında veya FWF Live aboneliğini kullandığında uygulama, satın alma hakkını doğrulamak ve geri yüklemek için ürün kimliğini, ürün türünü ve Google Play satın alma belirtecini hizmetimize gönderir. Google Play doğrulama yanıtı sipariş kimliği, abonelik durumu ve sona erme zamanını içerebilir. Bu veriler ödeme kartı veya banka bilgisi içermez; yalnızca satın alınan özellikleri açmak, iadeleri ve iptalleri uygulamak, kötüye kullanımı önlemek ve satın alma hakkını doğrulamak için kullanılır.</p>
+      <p>Bir takım paneli satın aldığında veya FWF Live aboneliğini kullandığında Android uygulaması ürün kimliğini, ürün türünü ve Google Play satın alma belirtecini; Apple uygulaması ise Apple tarafından kriptografik olarak imzalanmış StoreKit işlemini hizmetimize gönderir. Google Play veya Apple; işlem ya da sipariş kimliği, abonelik durumu, ortam ve sona erme zamanını sağlayabilir. Bu veriler ödeme kartı veya banka bilgisi içermez; yalnızca satın alma haklarını doğrulamak ve geri yüklemek, özellikleri açmak, iade ve iptalleri uygulamak ve kötüye kullanımı önlemek için kullanılır.</p>
 
       <h3>Gol bildirimleri</h3>
       <p>FWF Live, Firebase Cloud Messaging (FCM) kullanır. Google, mesajların ulaştırılması için bir Firebase kurulum kimliği, uygulama örneği kimliği ve kayıt belirteci oluşturabilir ve saatin seçtiği takım konusunu işleyebilir. Backend’imiz bildirimleri herkese açık takım konularına gönderir; bireysel cihaz kayıt belirteçlerini almaz veya saklamaz. Gol bildirimleri ve kutlamalar istenildiği zaman kapatılabilir.</p>
@@ -73,6 +73,7 @@
         <li><strong>Google Firebase Crashlytics</strong>, yayın sürümlerindeki çökme ve kararlılık tanılamalarını işler.</li>
         <li><strong>SportMonks</strong>, backend’imize futbol karşılaşması verisi sağlar. Kişisel mesajın veya yerel tercihlerin değil, sunucu tarafındaki veri isteklerinin muhatabıdır.</li>
         <li><strong>Google Play</strong>, kurulum, lisanslama, satın alma ve iadeleri kendi koşulları ve gizlilik politikası kapsamında işler.</li>
+        <li><strong>Apple App Store ve StoreKit</strong>, Apple platformundaki kurulum, satın alma, abonelik, geri yükleme, iptal ve iadeleri Apple’ın kendi koşulları ve gizlilik politikası kapsamında işler.</li>
       </ul>
       <p>FWF Live’da kişisel veri satmayız; reklam göstermez, reklam SDK’sı veya davranışsal analiz aracı kullanmayız. Crashlytics yalnızca çökme ve kararlılık tanılaması için kullanılır.</p>
 
@@ -83,7 +84,7 @@
       <p>Satın alma doğrulama kayıtları, satın alma hakkı geçerliyken ve sonrasında iade, iptal, dolandırıcılığı önleme, uyuşmazlık çözümü ve yasal yükümlülükler için makul ölçüde gerektiği sürece saklanabilir. İzin verilen durumlarda bu kayıtlarla ilgili silme talebini <a href="mailto:vahapunlu@gmail.com">vahapunlu@gmail.com</a> adresine gönderebilirsin; yasaların veya ödeme kayıtlarının tutulmasını gerektirdiği bilgiler saklanabilir.</p>
 
       <h3 id="data-deletion">Veri silme talebi</h3>
-      <p><a href="mailto:vahapunlu@gmail.com?subject=FWF%20Live%20veri%20silme%20talebi">vahapunlu@gmail.com</a> adresine “FWF Live veri silme talebi” konulu bir e-posta gönder ve talebi eşleştirebilmemiz için Google Play sipariş kimliğini yaz. Talep doğrulandıktan sonra satın alma belirteci, sipariş kimliği ve ilgili satın alma hakkı kaydı silinir veya geri döndürülemez biçimde anonimleştirilir. Güvenlik günlükleri en geç yedi gün içinde otomatik silinir. İade, dolandırıcılığı önleme, uyuşmazlık çözümü veya yasal kayıt yükümlülükleri için gereken sınırlı işlem bilgileri, gerekli süre boyunca saklanabilir.</p>
+      <p><a href="mailto:vahapunlu@gmail.com?subject=FWF%20Live%20veri%20silme%20talebi">vahapunlu@gmail.com</a> adresine “FWF Live veri silme talebi” konulu bir e-posta gönder ve talebi eşleştirebilmemiz için Google Play sipariş kimliğini veya Apple işlem kimliğini yaz. Talep doğrulandıktan sonra satın alma belirteci ya da imzalı işlem kaydı, sipariş veya işlem kimliği ve ilgili satın alma hakkı kaydı silinir veya geri döndürülemez biçimde anonimleştirilir. Güvenlik günlükleri en geç yedi gün içinde otomatik silinir. Yasal olarak tutulması gereken sınırlı işlem bilgileri saklanabilir.</p>
 
       <h3>Güvenlik ve uluslararası işleme</h3>
       <p>Şifreli HTTPS bağlantıları kullanır ve işlemeyi hizmet için gerekenle sınırlarız. Hizmet sağlayıcılarımız bilgileri sözleşmesel ve yasal güvenceleri kapsamında senin ülkenden farklı ülkelerde işleyebilir. Hiçbir internet hizmeti mutlak güvenlik garantisi veremez.</p>
@@ -103,7 +104,7 @@
       <h2>Hizmet Koşulları</h2>
 
       <h3>Hizmet</h3>
-      <p>FWF Live, yerel olarak kurulan futbol saat yüzlerini çevrim içi fikstür, puan durumu, maç olayları, canlı skor, maç günü durumu ve isteğe bağlı gol bildirimleriyle birleştirir. Bazı özellikler uyumlu telefon, Wear OS saat, Google hizmetleri, internet bağlantısı, desteklenen lig ve güncel uygulama sürümü gerektirir.</p>
+      <p>FWF Live, futbol saat yüzlerini ve takım panellerini çevrim içi fikstür, puan durumu, maç olayları, canlı skor, maç günü durumu ve isteğe bağlı gol bildirimleriyle birleştirir. Bazı özellikler uyumlu Android telefon veya iPhone, Wear OS saat veya Apple Watch, ilgili platform hizmetleri, internet bağlantısı, desteklenen lig ve güncel uygulama sürümü gerektirir.</p>
 
       <aside class="notice">
         <strong>Canlı hizmetin kullanılabilirliği ve bakım</strong>
@@ -118,10 +119,10 @@
       <p>Kapsam; veri sağlayıcı erişimine, teknik uyumluluğa, haklara, fikstüre ve hizmet kapasitesine bağlıdır. Geçerli bir teknik, yasal, güvenlik, sağlayıcı veya işletim sebebiyle takım, lig, sunum veya yardımcı özellik ekleyebilir, kaldırabilir ya da değiştirebiliriz. Tüketici haklarını dikkate almadan ücretli işlevleri önemli ölçüde azaltmayız ve makul olarak mümkün olduğunda önceden bildirim yaparız.</p>
 
       <h3>Satın alma ve iadeler</h3>
-      <p>Satın almalar Google Play tarafından işlenir ve Google’ın ödeme ve iade süreçlerine tabidir. Satın alma; uygulamayı hesabınla ilişkili uyumlu cihazlarda kullanman için kişisel, geri alınabilir, münhasır olmayan ve devredilemez bir lisans verir. Yazılımın, futbol verisinin, kulüp işaretlerinin veya diğer fikrî mülkiyetin sahipliğini devretmez. Bu koşullar, hukuken kaldırılamayan iade, onarım, bedel indirimi, sözleşmeden dönme, garanti veya uygunluk haklarını sınırlamaz.</p>
+      <p>Satın almalar Google Play veya Apple App Store tarafından işlenir ve ilgili mağazanın ödeme, yenileme, iptal ve iade süreçlerine tabidir. Otomatik yenilenen abonelikler ilgili mağaza hesabından iptal edilene kadar sürer. Satın alma, uygulamayı hesabınla ilişkili uyumlu cihazlarda kullanman için kişisel, geri alınabilir, münhasır olmayan ve devredilemez bir lisans verir. Zorunlu tüketici hakları saklıdır.</p>
 
       <h3>Güncellemeler ve uyumluluk</h3>
-      <p>Android, Wear OS, Google hizmetleri ve cihaz üreticileri platformlarını değiştirebilir. Güvenlik, uyumluluk, veri bütünlüğü veya hizmetin devamı için gerekli güncellemeler sunabiliriz. Bildirilen gerekli bir güncellemenin kurulmaması, kontrolümüz dışındaki nedenlerle bazı özellikleri etkileyebilir. Her cihazı, işletim sistemi sürümünü veya üçüncü taraf hizmetini süresiz destekleme garantisi vermeyiz.</p>
+      <p>Android, iOS, Wear OS, watchOS, Google ve Apple hizmetleri ile cihaz üreticileri platformlarını değiştirebilir. Güvenlik, uyumluluk, veri bütünlüğü veya hizmetin devamı için gerekli güncellemeler sunabiliriz. Bildirilen gerekli bir güncellemenin kurulmaması bazı özellikleri etkileyebilir. Her cihazı, işletim sistemi sürümünü veya üçüncü taraf hizmetini süresiz destekleme garantisi vermeyiz.</p>
 
       <h3>FWF Live’ı kullanımın</h3>
       <p>Kendi saatinde gösterdiğin kişisel metinden sen sorumlusun. Hizmeti hukuka aykırı kullanamaz; çalışmasını engelleyemez; korunan sistemleri yoklayamaz; kötüye kullanım niteliğinde otomatik istek oluşturamaz; erişim kontrollerini aşamaz; korunan futbol verisini yeniden dağıtamaz veya yürürlükteki hukukun açıkça izin verdiği durumlar dışında uygulamayı tersine mühendisliğe tabi tutamazsın.</p>
