@@ -193,6 +193,19 @@ ul {
   padding-left: 1.25rem;
 }
 
+.install-steps {
+  margin: 0;
+  padding-left: 1.35rem;
+}
+
+.install-steps li {
+  padding-left: .35rem;
+}
+
+.install-steps strong {
+  color: var(--text);
+}
+
 code {
   padding: .15em .38em;
   border: 1px solid var(--line);
