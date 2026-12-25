@@ -1,0 +1,14 @@
+{
+  "faces": [
+    {
+      "number": "01", "name": "Groove 01", "package": "studio.vahap.groove01", "live": false,
+      "style": "vinyl", "accent": "#FF6314",
+      "tagline": {"en": "Album cover and a big, clear clock", "tr": "Albüm kapağı ve büyük, net saat"}
+    },
+    {
+      "number": "02", "name": "Groove 02", "package": "studio.vahap.groove02", "live": false,
+      "style": "cassette", "accent": "#19F5D8",
+      "tagline": {"en": "Your song on the cassette label", "tr": "Şarkınız kaset etiketinde"}
+    }
+  ]
+}
