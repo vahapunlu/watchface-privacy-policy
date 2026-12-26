@@ -1,14 +1,36 @@
 {
   "faces": [
     {
-      "number": "01", "name": "Groove 01", "package": "studio.vahap.groove01", "live": false,
-      "style": "vinyl", "accent": "#FF6314",
-      "tagline": {"en": "Album cover and a big, clear clock", "tr": "Albüm kapağı ve büyük, net saat"}
+      "number": "01",
+      "name": "Groove 01",
+      "package": "studio.vahap.groove01",
+      "live": false,
+      "style": "vinyl",
+      "accent": "#FF6314",
+      "tagline": {
+        "en": "Album cover and a big, clear clock",
+        "tr": "Albüm kapağı ve büyük, net saat",
+        "de": "Albumcover und eine große, klare Uhr",
+        "es": "Portada del álbum y una hora grande y clara",
+        "pt": "Capa do álbum e um relógio grande e nítido",
+        "fr": "Pochette de l’album et une grande heure bien lisible"
+      }
     },
     {
-      "number": "02", "name": "Groove 02", "package": "studio.vahap.groove02", "live": false,
-      "style": "cassette", "accent": "#19F5D8",
-      "tagline": {"en": "Your song on the cassette label", "tr": "Şarkınız kaset etiketinde"}
+      "number": "02",
+      "name": "Groove 02",
+      "package": "studio.vahap.groove02",
+      "live": false,
+      "style": "cassette",
+      "accent": "#19F5D8",
+      "tagline": {
+        "en": "Your song on the cassette label",
+        "tr": "Şarkınız kaset etiketinde",
+        "de": "Dein Song auf dem Kassettenetikett",
+        "es": "Tu canción en la etiqueta del casete",
+        "pt": "Sua música na etiqueta da fita cassete",
+        "fr": "Votre titre sur l’étiquette de la cassette"
+      }
     }
   ]
 }
